@@ -1,6 +1,6 @@
 <div align="center">
 
-# FINTÚ & CO.
+# ALLICHAY
 
 <img src="https://github.com/Fintu-Co/Fintu/blob/master/.github/workflows/docs/landing.png">
 
@@ -26,13 +26,13 @@ Gestiona la deuda, los ciclos de facturación y los pagos de tus tarjetas de cr�
 
 ## ¿Qué es?
 
-Fintú es una aplicación web para personas en el **Perú** que usan tarjetas de crédito y no quieren pagar intereses por despiste. Registras tus tarjetas y movimientos, y la app te muestra en qué punto del ciclo estás, cuánto debes, cuándo pagar y cómo va tu salud financiera. **No pide credenciales bancarias**: todo lo ingresa el usuario.
+Allichay es una aplicación web para personas en el **Perú** que usan tarjetas de crédito y no quieren pagar intereses por despiste. Registras tus tarjetas y movimientos, y la app te muestra en qué punto del ciclo estás, cuánto debes, cuándo pagar y cómo va tu salud financiera. **No pide credenciales bancarias**: todo lo ingresa el usuario.
 
 ## Funcionalidades
 
 - 💳 **Tarjetas**: registro por banco, línea de crédito, fechas de corte y de pago, deuda actual.
 - 🧾 **Movimientos**: consumos y pagos por tarjeta y por rango de fechas, con limpieza automática programada.
-- 📊 **Analítica**: gráficos de uso por tarjeta, análisis del ciclo de facturación y el **Fintú Score** (0–100).
+- 📊 **Analítica**: gráficos de uso por tarjeta, análisis del ciclo de facturación y el **Allichay Score** (0–100).
 - 🎯 **Metas de ahorro y pago**, con seguimiento de progreso.
 - 🎓 **Sección educativa** para quien recién empieza con tarjetas: un recorrido paso a paso y un comparador con/sin garantía.
 - 🔐 **Cuentas**: registro, login con JWT, cambio y recuperación de contraseña por correo.
