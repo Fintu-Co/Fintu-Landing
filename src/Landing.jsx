@@ -462,7 +462,10 @@ export default function Landing() {
         {/* ─── HERO ─── */}
         <header className="lp-frame lp-hero">
           <div className="lp-hero-top">
-            <h1 className="lp-h1">No pagues<br />intereses de más.</h1>
+            <div>
+              <span className="lp-eyebrow lp-hero-eyebrow">Fintú Tarjetas</span>
+              <h1 className="lp-h1">No pagues<br />intereses de más.</h1>
+            </div>
             <div className="lp-hero-side">
               <p>
                 Te decimos cuánto pagar y cuándo, tarjeta por tarjeta, para que
@@ -534,9 +537,9 @@ export default function Landing() {
                 </p>
               </div>
               <ul className="lp-b-examples">
-                <li><b>Qué tarjeta bajar primero</b><span>La que más te cuesta en intereses.</span></li>
-                <li><b>Cuánto pagar este mes</b><span>Tres opciones con tus montos reales.</span></li>
-                <li><b>Cuándo sales de deudas</b><span>Con lo que puedes pagar al mes.</span></li>
+                <li><b>Fintú Plan</b><span>Cuándo sales de deudas y qué tarjeta bajar primero.</span></li>
+                <li><b>Fintú Reporte</b><span>Cada mes, cómo vas frente al anterior y qué mejorar.</span></li>
+                <li><b>Fintú Compara</b><span>Si tu tasa es cara frente a otros bancos.</span></li>
               </ul>
             </article>
           </div>

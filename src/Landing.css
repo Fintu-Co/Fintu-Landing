@@ -192,6 +192,7 @@ body { background: #E9E3DA; }
 }
 @media (min-width: 1344px) { .lp-frame { margin-left: auto; margin-right: auto; } }
 
+.lp-hero-eyebrow { display: block; margin-bottom: 14px; }
 .lp-hero-top {
   display: flex;
   flex-wrap: wrap;
