@@ -99,7 +99,7 @@ const LEGAL = {
     intro: 'Lo esencial, en palabras simples.',
     updated: 'Octubre 2026',
     sections: [
-      { h: '1. Qué es Allichay', p: [
+      { h: '1. Qué es Fintú', p: [
         'Una herramienta para ordenar tus tarjetas de crédito. No somos un banco: no prestamos dinero ni nos conectamos a tu banco. Todo lo que ves en la app lo registras tú.',
       ]},
       { h: '2. Cuánto pagas y qué obtienes', p: [
@@ -116,8 +116,8 @@ const LEGAL = {
       { h: '5. Devoluciones', p: [
         'Como es un producto digital que usas desde el primer día, no devolvemos el pago una vez activado tu acceso. La excepción: si te cobramos por error, te lo devolvemos.',
       ]},
-      { h: '6. Lo que es de Allichay', p: [
-        'La marca, el diseño, el código y los textos de Allichay son nuestros. No se pueden copiar ni reutilizar sin nuestro permiso por escrito.',
+      { h: '6. Lo que es de Fintú', p: [
+        'La marca, el diseño, el código y los textos de Fintú & Co. son nuestros. No se pueden copiar ni reutilizar sin nuestro permiso por escrito.',
       ]},
       { h: '7. Bancos y tasas que mencionamos', p: [
         'Los nombres de bancos y tarjetas pertenecen a sus dueños. Los mencionamos solo para que puedas identificarlos y comparar. No trabajamos con ellos ni los promocionamos.',
@@ -158,7 +158,7 @@ const LEGAL = {
       ]},
       { h: '7. Lo que se guarda en tu navegador', p: [
         'Guardamos tu sesión en tu navegador para que no tengas que entrar cada vez. Se borra cuando cierras sesión. También recordamos pequeñas preferencias, como si ya cerraste el aviso para instalar la app.',
-        'No usamos cookies de publicidad ni de análisis, ni rastreamos lo que haces fuera de Allichay. Por eso no te pedimos aceptar cookies. Al pagar, PayPal puede usar sus propias cookies para procesar el pago.',
+        'No usamos cookies de publicidad ni de análisis, ni rastreamos lo que haces fuera de Fintú. Por eso no te pedimos aceptar cookies. Al pagar, PayPal puede usar sus propias cookies para procesar el pago.',
       ]},
     ],
   },
@@ -263,11 +263,9 @@ const FAQS = [
   { q: '¿Es una app o una página web?',
     a: 'Las dos cosas. Funciona desde el navegador de tu celular o tu computadora, y en el celular puedes instalarla como app: queda en tu pantalla de inicio, con su ícono, sin pasar por ninguna tienda de apps.' },
   { q: 'Aún no tengo tarjeta, ¿me sirve?',
-    a: 'Sí. Si recién empiezas, una tarjeta con garantía (dejas un depósito como respaldo) es la forma más fácil de armar tu historial, y Allichay te acompaña a cuidarlo desde el primer día.' },
+    a: 'Sí. Si recién empiezas, una tarjeta con garantía (dejas un depósito como respaldo) es la forma más fácil de armar tu historial, y Fintú te acompaña a cuidarlo desde el primer día.' },
   { q: '¿Y si olvido mi contraseña?',
     a: 'No pasa nada: la recuperas con tu correo desde la pantalla de inicio de sesión, en un minuto.' },
-  { q: '¿Por qué se llama Allichay?',
-    a: 'En quechua, allichay significa arreglar, poner en orden, mejorar. Eso hacemos con tus tarjetas: ordenarlas para que pagues a tiempo y no pagues intereses de más.' },
 ];
 
 const NAV = [
@@ -429,8 +427,8 @@ export default function Landing() {
       {/* ─── NAV ─── */}
       <nav className={`lp-nav${navScrolled ? ' is-scrolled' : ''}`}>
         <div className="lp-nav-in">
-          <a href="#top" className="lp-nav-logo" onClick={go('top')} aria-label="Allichay, ir al inicio">
-            <BrandLogo size="sm" conCo as="span" />
+          <a href="#top" className="lp-nav-logo" onClick={go('top')} aria-label="Fintú & Co., ir al inicio">
+            <BrandLogo size="sm" as="span" />
           </a>
           <div className="lp-nav-links">
             {NAV.map((n) => <a key={n.id} href={`#${n.id}`} onClick={go(n.id)}>{n.label}</a>)}
@@ -486,7 +484,7 @@ export default function Landing() {
         {/* ─── BENEFICIOS ─── */}
         <section id="beneficios" className="lp-sec">
           <div className="lp-sec-head reveal">
-            <span className="lp-eyebrow">Por qué Allichay</span>
+            <span className="lp-eyebrow">Por qué Fintú</span>
             <h2 className="lp-h2">Menos sustos.<br />Menos intereses.</h2>
           </div>
 
@@ -531,7 +529,7 @@ export default function Landing() {
                 <span className="lp-b-ico"><IcSpark /></span>
                 <h3>Hecho a tu medida</h3>
                 <p>
-                  Allichay se adapta a tus tarjetas y a tu forma de pagar. Así, en vez de
+                  Fintú se adapta a tus tarjetas y a tu forma de pagar. Así, en vez de
                   consejos genéricos, te dice qué te conviene a ti.
                 </p>
               </div>
@@ -580,7 +578,7 @@ export default function Landing() {
             ) : (
               <>
                 <h2 className="lp-h2 lp-h2--light">Una vez. De por vida.</h2>
-                <p>Solo para los primeros {oferta?.limite ?? 100} usuarios. Después, Allichay pasará a un pago anual.</p>
+                <p>Solo para los primeros {oferta?.limite ?? 100} usuarios. Después, Fintú pasará a un pago anual.</p>
                 {oferta?.quedan != null && (
                   <p className="lp-price-cupos"><strong>Quedan {oferta.quedan} de {oferta.limite}</strong> cupos de fundador.</p>
                 )}
@@ -655,7 +653,7 @@ export default function Landing() {
 
         <div className="lp-foot">
           <div className="lp-foot-brand">
-            <BrandLogo size="md" conCo />
+            <BrandLogo size="md" />
             <p>La app peruana para pagar tus tarjetas a tiempo.</p>
           </div>
           <div className="lp-foot-col">
@@ -675,7 +673,7 @@ export default function Landing() {
           </div>
         </div>
 
-        <p className="lp-copy">© {new Date().getFullYear()} Allichay · Hecho en Perú</p>
+        <p className="lp-copy">© {new Date().getFullYear()} Fintú &amp; Co. · Hecho en Perú</p>
       </footer>
 
       {/* ─── CTA FIJO EN CELULAR ─── */}

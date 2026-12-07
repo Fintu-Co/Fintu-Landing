@@ -1,8 +1,7 @@
 /* ════════════════════════════════════════════════════════════
-   BRAND LOGO — Allichay
-   Símbolo (aro + tilde) + wordmark ALLICHAY (SVG, trazo propio) y,
-   en el logo completo, "& Co." en Fraunces itálica. Todo en `em`,
-   escalado por la variable --bl.
+   BRAND LOGO — Fintú & Co.
+   Símbolo "ú" + wordmark FINTÚ (SVG, trazo propio) + "& Co." en
+   Fraunces itálica. Todo en `em`, escalado por la variable --bl.
 ════════════════════════════════════════════════════════════ */
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap');
 
@@ -36,9 +35,11 @@
 /* ── Wordmark ── */
 .brand-logo-word {
   display: block;
-  height: 0.82em;
+  height: 1.25em;
   width: auto;
-  aspect-ratio: 431 / 64.5;
+  aspect-ratio: 262 / 98;
+  /* el viewBox reserva espacio arriba para la tilde: se baja para alinear las letras con el símbolo */
+  margin-top: -0.18em;
 }
 
 .brand-logo-amp {
